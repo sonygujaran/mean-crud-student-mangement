@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Environment variables (keeps your MongoDB Atlas URI safe)
+.env
+*.env
+
+# Angular build & cache
+dist/
+.angular/
+
+# Logs & OS files
+npm-debug.log*
+.DS_Store
+Thumbs.db
